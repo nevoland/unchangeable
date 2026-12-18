@@ -1,5 +1,4 @@
 import type { Path } from "../types";
-
 import { isEmpty } from "./isEmpty.js";
 import { set } from "./set.js";
 

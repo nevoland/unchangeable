@@ -1,6 +1,5 @@
 import { EMPTY_OBJECT, REMOVE } from "../constants.js";
-import { Remove } from "../types.js";
-
+import type { Remove } from "../types.js";
 import { isEmpty } from "./isEmpty.js";
 
 export function setProperty<

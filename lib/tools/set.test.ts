@@ -1,7 +1,6 @@
 import { expect, test } from "vitest";
 
 import { APPEND, REMOVE } from "../constants.js";
-
 import { set } from "./set.js";
 
 test("updates a collection", () => {

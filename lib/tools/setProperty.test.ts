@@ -1,7 +1,6 @@
 import { expect, test } from "vitest";
 
 import { EMPTY_OBJECT, REMOVE } from "../constants.js";
-
 import { setProperty } from "./setProperty.js";
 
 test("sets a property by returning a new object", () => {

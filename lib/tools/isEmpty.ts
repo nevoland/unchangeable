@@ -12,10 +12,8 @@ const { isArray } = Array;
  * @param value The value to check.
  * @returns `true` if the value is empty, `false` otherwise.
  */
-export function isEmpty<T extends undefined>(
-  value?: undefined,
-): value is undefined;
-export function isEmpty<T extends null>(value: null): value is null;
+export function isEmpty(value?: undefined): value is undefined;
+export function isEmpty(value: null): value is null;
 export function isEmpty<T extends string>(value: T): value is T & "";
 export function isEmpty<T extends readonly any[]>(
   value?: T,

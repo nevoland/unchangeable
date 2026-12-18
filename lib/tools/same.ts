@@ -29,7 +29,7 @@ export function same(a?: unknown, b?: unknown): boolean {
       return false;
     }
     for (let i = 0; i < length; i++) {
-      const key = keyList[i];
+      const key = keyList[i]!;
       if (
         !same(
           (a as Record<string, unknown>)[key],

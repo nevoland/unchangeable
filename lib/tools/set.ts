@@ -1,6 +1,5 @@
 import { APPEND, EMPTY_ARRAY, EMPTY_OBJECT, PREPEND } from "../constants.js";
 import type { Path } from "../types";
-
 import { setItem } from "./setItem.js";
 import { setProperty } from "./setProperty.js";
 
