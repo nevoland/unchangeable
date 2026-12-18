@@ -1,5 +1,5 @@
 import { APPEND, EMPTY_ARRAY, PREPEND, REMOVE } from "../constants.js";
-import { Append, Prepend, Remove } from "../types.js";
+import type { Append, Prepend, Remove } from "../types.js";
 
 /**
  * Returns a new array with `array[index]` set to `value` if `array[index]` is strictly different from `value`. Otherwise, returns the provided `array`.

@@ -1,7 +1,6 @@
 import { expect, test } from "vitest";
 
 import { APPEND, EMPTY_ARRAY, PREPEND, REMOVE } from "../constants.js";
-
 import { setItem } from "./setItem.js";
 
 test("sets an item by returning a new array", () => {

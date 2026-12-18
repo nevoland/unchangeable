@@ -1,4 +1,4 @@
-import { Empty } from "./Empty.js";
+import type { Empty } from "./Empty.js";
 
 export type WithoutEmpty<T> = T extends readonly (infer U)[]
   ? readonly Exclude<U, Empty>[]

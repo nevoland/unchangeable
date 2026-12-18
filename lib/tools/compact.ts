@@ -1,6 +1,5 @@
 import { EMPTY_ARRAY, EMPTY_OBJECT } from "../constants.js";
 import type { WithoutEmpty } from "../types.js";
-
 import { isEmpty } from "./isEmpty.js";
 import { negate } from "./negate.js";
 

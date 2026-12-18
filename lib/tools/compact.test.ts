@@ -1,7 +1,6 @@
 import { expect, test } from "vitest";
 
 import { EMPTY_ARRAY, EMPTY_OBJECT } from "../constants.js";
-
 import { compact } from "./compact.js";
 
 test("returns EMPTY_ARRAY for empty arrays", () => {
